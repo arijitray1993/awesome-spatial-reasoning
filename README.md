@@ -109,6 +109,7 @@
 
 ## Related repos/surveys
 - https://github.com/ActiveVisionLab/Awesome-LLM-3D
+- https://github.com/fendouai/awesome-embodied-ai
   
 ----
 
