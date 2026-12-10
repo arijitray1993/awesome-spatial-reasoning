@@ -64,6 +64,7 @@
 #### Reasoning, chain-of-thought, RL
 |Paper|Venue/Date|Code|
 |-|-|-|
+|[Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines](https://arxiv.org/abs/2611.11344)|NeurIPS 2026|[Code](https://github.com/tmlr-group/Spatial-Harness)|
 |[Spatial-Interactor: Learning Spatial Reasoning through Interaction with the Observable Physical World](https://arxiv.org/abs/2609.23038)|Preprint 2026|[Code](https://github.com/ZJU-OmniAI/Spatial-Interactor)|
 |[Machine Mental Imagery: Empower Multimodal Reasoning with Latent Visual Tokens](https://www.arxiv.org/abs/2506.17218)|2025|-|
 |[COT-VLA](https://arxiv.org/abs/2503.22020)|2025|-|
