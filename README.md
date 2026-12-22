@@ -64,6 +64,7 @@
 #### Reasoning, chain-of-thought, RL
 |Paper|Venue/Date|Code|
 |-|-|-|
+|[Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177)|arXiv 2026|[GitHub](https://github.com/neuroailab/psi-0.6)|
 |[Spatial-Interactor: Learning Spatial Reasoning through Interaction with the Observable Physical World](https://arxiv.org/abs/2609.23038)|Preprint 2026|[Code](https://github.com/ZJU-OmniAI/Spatial-Interactor)|
 |[Machine Mental Imagery: Empower Multimodal Reasoning with Latent Visual Tokens](https://www.arxiv.org/abs/2506.17218)|2025|-|
 |[COT-VLA](https://arxiv.org/abs/2503.22020)|2025|-|
